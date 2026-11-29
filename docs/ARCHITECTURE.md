@@ -2,7 +2,7 @@
 
 MiniDB is an embedded, in-memory key-value store. It uses a sharded hash table for lookup and a per-shard LRU list for eviction. This document explains the main structures and how they work together.
 
-## System Overview
+## System Architecture Overview
 
 The database receives a key. It hashes the key and selects one shard. The shard uses its map to find the node and its list to track recency.
 
