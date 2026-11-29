@@ -6,8 +6,8 @@
 #include <string.h>
 
 void test_distribution() {
-  size_t num_shards = 4;
-  size_t shard_capacity = 1024;
+  size_t num_shards = 2;
+  size_t shard_capacity = 2048;
   Database* db = NewDatabase(num_shards, shard_capacity);
   assert(db != NULL);
 
